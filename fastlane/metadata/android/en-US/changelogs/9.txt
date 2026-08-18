@@ -1,0 +1,4 @@
+✨ v1.6.0
+- Wearable-style equalizer: nine bands and a Custom preset you can tune by ear
+- Custom EQ can also be used in Music Rules
+- Works with Galaxy Buds 4 Pro, Buds 4, Buds 3 and Buds 3 Pro

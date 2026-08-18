@@ -1,0 +1,4 @@
+✨ v1.6.0
+- Galaxy Wearable üslubunda ekvalayzer: doqquz zolaq və Fərdi ön ayar
+- Fərdi EQ musiqi qaydalarında da seçilə bilər
+- Galaxy Buds 4 Pro, Buds 4, Buds 3 və Buds 3 Pro ilə işləyir
